@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPSF SOTW | Industry (Industrial Pharmacy) Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal-dark: #063d3d;
+      --teal-primary: #0b5d5e;
+      --teal-mid: #0f766e;
+      --teal-accent: #14b8a6;
+      --teal-light: #e6f6f5;
+      --teal-glow: rgba(20, 184, 166, 0.25);
+      --white: #ffffff;
+      --bg-page: #f2f8f8;
+      --text-main: #0f2929;
+      --text-muted: #4b6565;
+      --border: #d5e6e6;
+      --success: #0d9488;
+      --success-bg: #ecfdf5;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --shadow-sm: 0 4px 12px rgba(6, 61, 61, 0.06);
+      --shadow-md: 0 12px 32px rgba(6, 61, 61, 0.10);
+      --shadow-lg: 0 20px 45px rgba(6, 61, 61, 0.14);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(20, 184, 166, 0.14) 0%, transparent 38%),
+        radial-gradient(circle at 88% 18%, rgba(11, 93, 94, 0.12) 0%, transparent 35%),
+        var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding-bottom: 60px;
+    }
+
+    /* Header & Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal-primary) 55%, var(--teal-mid) 100%);
+      color: var(--white);
+      padding: 36px 20px 72px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 320px;
+      height: 320px;
+      top: -120px;
+      left: -80px;
+    }
+
+    .hero::after {
+      width: 260px;
+      height: 260px;
+      bottom: -90px;
+      right: -60px;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo-wrapper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 10px 22px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+      margin-bottom: 24px;
+      transition: transform 0.25s ease;
+    }
+
+    .logo-wrapper:hover {
+      transform: translateY(-2px);
+    }
+
+    .brand-logo {
+      max-height: 54px;
+      width: auto;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #d9fffa;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4.2vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #7ef5e7;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
+    .hero-desc {
+      max-width: 620px;
+      margin: 0 auto;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 820px;
+      margin: -42px auto 0;
+      padding: 0 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Progress Bar Card */
+    .progress-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      margin-bottom: 22px;
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--teal-light);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal-primary), var(--teal-accent));
+      border-radius: 999px;
+      transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Question Cards */
+    .question-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 26px 26px 22px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .question-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .question-card.answered {
+      border-color: rgba(15, 118, 110, 0.45);
+    }
+
+    .question-card.unanswered-highlight {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.12);
+      animation: shake 0.35s ease;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }
+
+    .q-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal-mid);
+      background: var(--teal-light);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .q-text {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: #fafdfd;
+      user-select: none;
+    }
+
+    .option-label:hover {
+      border-color: var(--teal-accent);
+      background: var(--teal-light);
+    }
+
+    .option-label input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .option-badge {
+      width: 30px;
+      height: 30px;
+      min-width: 30px;
+      border-radius: 8px;
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--teal-dark);
+      transition: all 0.2s ease;
+    }
+
+    .option-text {
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .option-label.selected {
+      border-color: var(--teal-primary);
+      background: #e1f4f2;
+      box-shadow: 0 0 0 3px var(--teal-glow);
+    }
+
+    .option-label.selected .option-badge {
+      background: var(--teal-primary);
+      border-color: var(--teal-primary);
+      color: var(--white);
+    }
+
+    /* Post-submit option states */
+    .option-label.is-correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+    }
+
+    .option-label.is-correct .option-badge {
+      background: var(--success);
+      border-color: var(--success);
+      color: var(--white);
+    }
+
+    .option-label.is-wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .option-label.is-wrong .option-badge {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: var(--white);
+    }
+
+    .option-label.disabled {
+      cursor: default;
+    }
+
+    .explanation-box {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      border-left: 4px solid var(--teal-mid);
+      background: #f0f9f8;
+      color: var(--teal-dark);
+      animation: fadeSlideUp 0.3s ease;
+    }
+
+    .explanation-box.show {
+      display: block;
+    }
+
+    .explanation-box.wrong-exp {
+      border-left-color: var(--danger);
+      background: #fff5f5;
+      color: #7f1d1d;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Validation Warning */
+    .validation-msg {
+      display: none;
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .validation-msg.show {
+      display: block;
+      animation: fadeSlideUp 0.25s ease;
+    }
+
+    /* Submit & Action Buttons */
+    .actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin: 26px 0 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 30px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--teal-primary), var(--teal-mid));
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(11, 93, 94, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(11, 93, 94, 0.36);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal-primary);
+    }
+
+    .btn-secondary:hover {
+      background: var(--teal-light);
+      transform: translateY(-2px);
+    }
+
+    /* Result Section */
+    .result-section {
+      display: none;
+      margin-top: 28px;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      animation: fadeSlideUp 0.45s ease;
+    }
+
+    .result-section.show {
+      display: block;
+    }
+
+    .result-banner {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal-primary) 100%);
+      color: var(--white);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .score-circle {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 4px solid #5eead4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 0 30px rgba(94, 234, 212, 0.25);
+    }
+
+    .score-number {
+      font-size: 2.1rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .score-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ccfbf1;
+      margin-top: 4px;
+      font-weight: 700;
+    }
+
+    .result-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .result-body {
+      padding: 28px 26px 32px;
+    }
+
+    .arabic-message {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      direction: rtl;
+      text-align: right;
+      font-size: 1.08rem;
+      line-height: 1.9;
+      color: var(--text-main);
+      background: #f5fbfb;
+      border: 1px solid var(--border);
+      border-right: 5px solid var(--teal-mid);
+      padding: 22px 22px;
+      border-radius: var(--radius-md);
+      margin-bottom: 24px;
+    }
+
+    .arabic-message p {
+      margin-bottom: 12px;
+    }
+
+    .arabic-message p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Registration Callout */
+    .register-box {
+      background: linear-gradient(135deg, #063d3d 0%, #0f766e 100%);
+      color: var(--white);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .register-ar {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      direction: rtl;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.8;
+      margin-bottom: 18px;
+      color: #f0fdfa;
+    }
+
+    .btn-register {
+      background: #ffffff;
+      color: var(--teal-dark);
+      padding: 15px 34px;
+      font-size: 1.04rem;
+      font-weight: 800;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .btn-register:hover {
+      background: #ccfbf1;
+      transform: translateY(-2px) scale(1.01);
+    }
+
+    /* Conference Benefits Section */
+    .benefits-section {
+      margin-top: 40px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .section-heading h2 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--teal-dark);
+      margin-bottom: 6px;
+    }
+
+    .section-heading p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 16px;
+    }
+
+    .benefit-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--teal-accent);
+    }
+
+    .benefit-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--teal-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .benefit-card h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin-bottom: 4px;
+    }
+
+    .benefit-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 44px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 0 16px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 28px 16px 64px;
+      }
+      .question-card {
+        padding: 20px 18px 18px;
+      }
+      .result-body {
+        padding: 20px 16px 24px;
+      }
+      .arabic-message {
+        font-size: 1rem;
+        padding: 16px;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo-wrapper">
+        <!-- Replace the SVG below with <img src="YOUR_LOGO_FILE.png" alt="EPSF SOTW Logo" class="brand-logo"> -->
+        <svg class="brand-logo" width="210" height="46" viewBox="0 0 210 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="EPSF SOTW Logo">
+          <rect x="2" y="4" width="38" height="38" rx="10" fill="#0B5D5E"/>
+          <path d="M13 24L19.5 30.5L29.5 16.5" stroke="#5EEAD4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="50" y="21" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14" fill="#063D3D" letter-spacing="0.06em">EPSF • SOTW</text>
+          <text x="50" y="36" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="10.5" fill="#0F766E" letter-spacing="0.03em">STEP ON THE WAY</text>
+        </svg>
+      </div>
+
+      <div>
+        <span class="badge">Pre-Track Challenge</span>
+      </div>
+      <h1>Industry (Industrial Pharmacy)</h1>
+      <div class="hero-subtitle">Quality. Safety. Production.</div>
+      <p class="hero-desc">
+        Discover the world of Pharmaceutical Industry! Test your knowledge, explore different departments, and find out what SOTW has prepared for your career journey.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Progress Bar -->
+    <div class="progress-card" id="progressCard">
+      <div class="progress-header">
+        <span>Your Progress</span>
+        <span id="progressText">0 of 5 answered (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Quiz Form -->
+    <form id="quizForm" novalidate>
+      <div id="questionsContainer"></div>
+
+      <div class="validation-msg" id="validationMsg">
+        Please answer all 5 questions before submitting the quiz.
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary" id="submitBtn">
+          Submit Quiz
+        </button>
+        <button type="button" class="btn btn-secondary" id="tryAgainBtn" style="display: none;">
+          ↻ Try Again
+        </button>
+      </div>
+    </form>
+
+    <!-- Dynamic Result Section -->
+    <section class="result-section" id="resultSection" aria-live="polite">
+      <div class="result-banner">
+        <div class="score-circle">
+          <div class="score-number" id="scoreDisplay">0/5</div>
+          <div class="score-label">Your Score</div>
+        </div>
+        <div class="result-title" id="resultTitle"></div>
+      </div>
+
+      <div class="result-body">
+        <div class="arabic-message" id="arabicMessage"></div>
+
+        <!-- Registration Callout (Shown for ALL scores) -->
+        <div class="register-box">
+          <div class="register-ar">
+            مستعد تاخد خطوتك الجاية؟ 👀<br />
+            انضم لينا في Step On The Way واكتشف بنفسك كل الفرص والتجارب اللي مستنياك!
+          </div>
+          <a
+            href="https://forms.gle/rUKEGt4WeviLL2xV6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-register"
+          >
+            Register Now – Join SOTW!
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Conference Benefits -->
+    <section class="benefits-section">
+      <div class="section-heading">
+        <h2>Why Join SOTW?</h2>
+        <p>Everything you need to take your first real step into the Pharmaceutical Industry</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">🧪</div>
+          <h3>Practical Workshops</h3>
+          <p>Hands-on experience bridging academic knowledge with real factory workflows.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">🌍</div>
+          <h3>Two Online Days</h3>
+          <p>Explore the Pharmaceutical Industry internationally and learn about global opportunities.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">🎯</div>
+          <h3>Industry Challenges</h3>
+          <p>Compete in real-world pharmaceutical challenges and team competitions.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">🏆</div>
+          <h3>Exciting Prizes</h3>
+          <p>Stand out in competitions and win special recognition and prizes.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">💼</div>
+          <h3>Job Fair & Internships</h3>
+          <p>Connect directly with training and internship opportunities to launch your career.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">💻</div>
+          <h3>LMS Learning Materials</h3>
+          <p>Understand the field step by step before the event through structured online modules.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    EPSF – Step On The Way (SOTW) • Pharmaceutical Industry Track
+  </footer>
+
+  <script>
+    const quizData = [
+      {
+        id: 1,
+        question: "Which department checks that every medicine meets quality standards before it is sold?",
+        options: {
+          A: "Marketing",
+          B: "Quality Assurance (QA)",
+          C: "Sales"
+        },
+        correct: "B",
+        explanation: "QA ensures every batch follows Good Manufacturing Practice (GMP) and is safe."
+      },
+      {
+        id: 2,
+        question: "What does GMP stand for in a pharmaceutical factory?",
+        options: {
+          A: "General Medical Plan",
+          B: "Good Manufacturing Practice",
+          C: "Global Market Price"
+        },
+        correct: "B",
+        explanation: "GMP is the international standard for making medicines safely and consistently."
+      },
+      {
+        id: 3,
+        question: "Which department mainly focuses on testing the final product in the lab?",
+        options: {
+          A: "Quality Control (QC)",
+          B: "Purchasing",
+          C: "Public Relations"
+        },
+        correct: "A",
+        explanation: "QC performs lab tests to make sure the product matches the specifications."
+      },
+      {
+        id: 4,
+        question: "Which team develops a new drug formula for the first time?",
+        options: {
+          A: "Warehouse",
+          B: "Research & Development (R&D)",
+          C: "HR"
+        },
+        correct: "B",
+        explanation: "R&D designs the formula and tests its stability before mass production."
+      },
+      {
+        id: 5,
+        question: "What is usually the first step in making tablets?",
+        options: {
+          A: "Packaging",
+          B: "Weighing and mixing raw materials",
+          C: "Printing the box"
+        },
+        correct: "B",
+        explanation: "Accurate weighing and mixing ensure every tablet has the exact right dose."
+      }
+    ];
+
+    const resultTemplates = {
+      low: {
+        title: "Rising Explorer 🚀",
+        html: `
+          <p>لسه رحلتك في عالم الـ Pharmaceutical Industry في بدايتها! 🚀</p>
+          <p>متقلقش، كل خبير بدأ من الصفر!</p>
+          <p>من خلال الـ SOTW LMS هتقدر تتعرف على المجال من البداية، وتفهم طبيعة شغل الأقسام المختلفة زي Production وQC وQA وR&amp;D.</p>
+          <p>وكمان خلال الـ Offline Event هتكتشف المجال بشكل عملي، وتتعرف على فرص وتطبيقات مختلفة ممكن تفتحلك آفاق جديدة!</p>
+        `
+      },
+      mid: {
+        title: "Track Achiever 💪",
+        html: `
+          <p>شاطر جدًا! 👏 عندك أساس كويس في الـ Industry، لكن لسه فيه كتير تقدر تتعلمه وتكتشفه!</p>
+          <p>من خلال SOTW هتقدر تطور فهمك للمجال عن طريق الـ LMS، وتشارك في Practical Workshops وتتعامل مع Real Industry Challenges.</p>
+          <p>وكمان هتتعرف على فرص مختلفة في أقسام زي Production وQC وQA وR&amp;D.</p>
+          <p>خطوتك الجاية ممكن تكون بداية طريقك في المجال!</p>
+        `
+      },
+      high: {
+        title: "SOTW Champion 🔥",
+        html: `
+          <p>ممتاز جدًا! 🔥 واضح إن عندك معرفة قوية بالـ Pharmaceutical Industry، ودلوقتي جه وقت إنك تنقل معرفتك للتجربة العملية!</p>
+          <p>مع SOTW هتستمتع بـ Hands-on Workshops، وتشارك في Industry Challenges وCompetitions، بالإضافة إلى Prizes مميزة.</p>
+          <p>وكمان هيكون عندك فرصة تستكشف الـ Pharmaceutical Industry خارج مصر من خلال يومين Online، تتعرف فيهم على طبيعة المجال وفرصه على المستوى الدولي.</p>
+          <p>ومتنساش الـ Job Fair اللي هيساعدك تتعرف على فرص الـ Internships والـ Training.</p>
+          <p>مستنيينك تكون جزء من التجربة!</p>
+        `
+      }
+    };
+
+    const questionsContainer = document.getElementById("questionsContainer");
+    const quizForm = document.getElementById("quizForm");
+    const progressText = document.getElementById("progressText");
+    const progressFill = document.getElementById("progressFill");
+    const validationMsg = document.getElementById("validationMsg");
+    const submitBtn = document.getElementById("submitBtn");
+    const tryAgainBtn = document.getElementById("tryAgainBtn");
+    const resultSection = document.getElementById("resultSection");
+    const scoreDisplay = document.getElementById("scoreDisplay");
+    const resultTitle = document.getElementById("resultTitle");
+    const arabicMessage = document.getElementById("arabicMessage");
+
+    let isSubmitted = false;
+
+    function renderQuiz() {
+      questionsContainer.innerHTML = "";
+      quizData.forEach((item, index) => {
+        const card = document.createElement("div");
+        card.className = "question-card";
+        card.id = `q-card-${item.id}`;
+
+        const optionsHtml = Object.entries(item.options)
+          .map(
+            ([key, text]) => `
+            <label class="option-label" data-q="${item.id}" data-opt="${key}">
+              <input type="radio" name="q${item.id}" value="${key}" />
+              <span class="option-badge">${key}</span>
+              <span class="option-text">${text}</span>
+            </label>
+          `
+          )
+          .join("");
+
+        card.innerHTML = `
+          <div class="q-meta">Question ${index + 1} of ${quizData.length}</div>
+          <div class="q-text">${item.question}</div>
+          <div class="options">${optionsHtml}</div>
+          <div class="explanation-box" id="exp-${item.id}"></div>
+        `;
+
+        questionsContainer.appendChild(card);
+      });
+
+      document.querySelectorAll('.option-label').forEach((label) => {
+        label.addEventListener("click", (e) => {
+          if (isSubmitted) {
+            e.preventDefault();
+            return;
+          }
+          const qId = label.getAttribute("data-q");
+          const input = label.querySelector('input[type="radio"]');
+          input.checked = true;
+
+          document
+            .querySelectorAll(`.option-label[data-q="${qId}"]`)
+            .forEach((el) => el.classList.remove("selected"));
+          label.classList.add("selected");
+
+          const card = document.getElementById(`q-card-${qId}`);
+          card.classList.add("answered");
+          card.classList.remove("unanswered-highlight");
+          validationMsg.classList.remove("show");
+
+          updateProgress();
+        });
+      });
+    }
+
+    function updateProgress() {
+      let answered = 0;
+      quizData.forEach((item) => {
+        if (document.querySelector(`input[name="q${item.id}"]:checked`)) {
+          answered++;
+        }
+      });
+      const pct = Math.round((answered / quizData.length) * 100);
+      progressText.textContent = `${answered} of ${quizData.length} answered (${pct}%)`;
+      progressFill.style.width = `${pct}%`;
+    }
+
+    quizForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (isSubmitted) return;
+
+      const unanswered = [];
+      quizData.forEach((item) => {
+        const selected = document.querySelector(`input[name="q${item.id}"]:checked`);
+        const card = document.getElementById(`q-card-${item.id}`);
+        if (!selected) {
+          unanswered.push(card);
+          card.classList.add("unanswered-highlight");
+        }
+      });
+
+      if (unanswered.length > 0) {
+        validationMsg.classList.add("show");
+        unanswered[0].scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+
+      isSubmitted = true;
+      validationMsg.classList.remove("show");
+
+      let score = 0;
+
+      quizData.forEach((item) => {
+        const selected = document.querySelector(`input[name="q${item.id}"]:checked`).value;
+        const expBox = document.getElementById(`exp-${item.id}`);
+        const labels = document.querySelectorAll(`.option-label[data-q="${item.id}"]`);
+
+        labels.forEach((label) => {
+          const opt = label.getAttribute("data-opt");
+          label.classList.add("disabled");
+          if (opt === item.correct) {
+            label.classList.add("is-correct");
+          } else if (opt === selected && selected !== item.correct) {
+            label.classList.add("is-wrong");
+          }
+        });
+
+        if (selected === item.correct) {
+          score++;
+          expBox.className = "explanation-box show";
+          expBox.innerHTML = `<strong>✅ Correct!</strong> ${item.explanation}`;
+        } else {
+          expBox.className = "explanation-box show wrong-exp";
+          expBox.innerHTML = `<strong>❌ Correct Answer: ${item.correct}.</strong> ${item.explanation}`;
+        }
+      });
+
+      // Determine ONE result message based on score
+      let chosenResult;
+      if (score <= 2) {
+        chosenResult = resultTemplates.low;
+      } else if (score <= 4) {
+        chosenResult = resultTemplates.mid;
+      } else {
+        chosenResult = resultTemplates.high;
+      }
+
+      scoreDisplay.textContent = `${score}/${quizData.length}`;
+      resultTitle.textContent = chosenResult.title;
+      arabicMessage.innerHTML = chosenResult.html;
+
+      resultSection.classList.add("show");
+      submitBtn.style.display = "none";
+      tryAgainBtn.style.display = "inline-flex";
+
+      resultSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    tryAgainBtn.addEventListener("click", () => {
+      isSubmitted = false;
+      resultSection.classList.remove("show");
+      submitBtn.style.display = "inline-flex";
+      tryAgainBtn.style.display = "none";
+      validationMsg.classList.remove("show");
+      renderQuiz();
+      updateProgress();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Initialize Quiz
+    renderQuiz();
+    updateProgress();
+  </script>
+</body>
+</html>
